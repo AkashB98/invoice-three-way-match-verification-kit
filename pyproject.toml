@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-three-way-match-verification-kit"
+version = "0.1.0"
+description = "Deterministic three-way match verification (PO vs goods receipt vs invoice) over synthetic records, with a payment gate."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["three_way_match"]
