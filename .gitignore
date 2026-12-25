@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/synthetic_dataset.json
+dist/
+*.egg-info/
