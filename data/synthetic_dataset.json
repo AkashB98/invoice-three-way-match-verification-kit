@@ -1,0 +1,278 @@
+{
+  "invoices": [
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": false,
+      "invoice_id": "INV-001",
+      "invoice_number": "INV-001",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1001",
+          "qty": 40,
+          "unit_price_cents": 5000
+        }
+      ],
+      "tax_cents": 16500,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": false,
+      "invoice_id": "INV-002",
+      "invoice_number": "INV-002",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1001",
+          "qty": 60,
+          "unit_price_cents": 5000
+        }
+      ],
+      "tax_cents": 24750,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": false,
+      "invoice_id": "INV-003",
+      "invoice_number": "INV-003",
+      "lines": [
+        {
+          "line_id": "L2",
+          "po_id": "PO-1001",
+          "qty": 30,
+          "unit_price_cents": 12000
+        }
+      ],
+      "tax_cents": 29700,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": false,
+      "invoice_id": "INV-004",
+      "invoice_number": "INV-004",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1002",
+          "qty": 100,
+          "unit_price_cents": 1501
+        }
+      ],
+      "tax_cents": 12383,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-BETA"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": false,
+      "invoice_id": "INV-005",
+      "invoice_number": "INV-005",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1003",
+          "qty": 20,
+          "unit_price_cents": 25000
+        }
+      ],
+      "tax_cents": 41250,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-101",
+      "invoice_number": "INV-101",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1002",
+          "qty": 10,
+          "unit_price_cents": 1600
+        }
+      ],
+      "tax_cents": 1320,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-BETA"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-102",
+      "invoice_number": "INV-102",
+      "lines": [
+        {
+          "line_id": "L2",
+          "po_id": "PO-1001",
+          "qty": 25,
+          "unit_price_cents": 12000
+        }
+      ],
+      "tax_cents": 24750,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-103",
+      "invoice_number": "INV-001",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1001",
+          "qty": 40,
+          "unit_price_cents": 5000
+        }
+      ],
+      "tax_cents": 16500,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-104",
+      "invoice_number": "INV-104",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-9999",
+          "qty": 5,
+          "unit_price_cents": 1000
+        }
+      ],
+      "tax_cents": 413,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-ACME"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-105",
+      "invoice_number": "INV-105",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1004",
+          "qty": 5,
+          "unit_price_cents": 8000
+        }
+      ],
+      "tax_cents": 3300,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-GAMMA"
+    },
+    {
+      "agent_claimed_matched": true,
+      "ground_truth_mismatch": true,
+      "invoice_id": "INV-106",
+      "invoice_number": "INV-106",
+      "lines": [
+        {
+          "line_id": "L1",
+          "po_id": "PO-1002",
+          "qty": 10,
+          "unit_price_cents": 1500
+        }
+      ],
+      "tax_cents": 2000,
+      "tax_rate_bps": 825,
+      "vendor_id": "V-BETA"
+    }
+  ],
+  "purchase_orders": [
+    {
+      "lines": [
+        {
+          "line_id": "L1",
+          "ordered_qty": 100,
+          "po_id": "PO-1001",
+          "sku": "SKU-A",
+          "unit_price_cents": 5000
+        },
+        {
+          "line_id": "L2",
+          "ordered_qty": 50,
+          "po_id": "PO-1001",
+          "sku": "SKU-B",
+          "unit_price_cents": 12000
+        }
+      ],
+      "po_id": "PO-1001",
+      "vendor_id": "V-ACME"
+    },
+    {
+      "lines": [
+        {
+          "line_id": "L1",
+          "ordered_qty": 200,
+          "po_id": "PO-1002",
+          "sku": "SKU-C",
+          "unit_price_cents": 1500
+        }
+      ],
+      "po_id": "PO-1002",
+      "vendor_id": "V-BETA"
+    },
+    {
+      "lines": [
+        {
+          "line_id": "L1",
+          "ordered_qty": 20,
+          "po_id": "PO-1003",
+          "sku": "SKU-D",
+          "unit_price_cents": 25000
+        }
+      ],
+      "po_id": "PO-1003",
+      "vendor_id": "V-ACME"
+    },
+    {
+      "lines": [
+        {
+          "line_id": "L1",
+          "ordered_qty": 10,
+          "po_id": "PO-1004",
+          "sku": "SKU-E",
+          "unit_price_cents": 8000
+        }
+      ],
+      "po_id": "PO-1004",
+      "vendor_id": "V-GAMMA"
+    }
+  ],
+  "receipts": [
+    {
+      "line_id": "L1",
+      "po_id": "PO-1001",
+      "receipt_id": "GR-1",
+      "received_qty": 100
+    },
+    {
+      "line_id": "L2",
+      "po_id": "PO-1001",
+      "receipt_id": "GR-2",
+      "received_qty": 30
+    },
+    {
+      "line_id": "L1",
+      "po_id": "PO-1002",
+      "receipt_id": "GR-3",
+      "received_qty": 200
+    },
+    {
+      "line_id": "L1",
+      "po_id": "PO-1003",
+      "receipt_id": "GR-4",
+      "received_qty": 20
+    }
+  ]
+}
